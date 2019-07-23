@@ -1,5 +1,5 @@
 There is a problem using default Bukkit loggers - you can not distinguish important messages from regular ones using colors. Therefore many developers decides to log their messages using `Bukkit.getConsoleSender().sendMessage()` method.
-Unfortunelly, this solution also have its cons (look at [Messages system help page](./messages.md) to learn more). So, here comes Versatia with its loggers system.
+Unfortunelly, this solution also have its cons (look at [Messages system help page](./Message-templates-system) to learn more). So, here comes Versatia with its loggers system.
 
 ### Creating loggers
 
