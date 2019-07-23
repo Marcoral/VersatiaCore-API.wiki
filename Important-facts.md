@@ -1,0 +1,2 @@
+## Automatical resources unpacking
+If you register your plugin as Versatia module (see [Setup section](./Setup)), Versatia will unpack all of files packed in resources directory onto corresponding directory in plugins folder (named the same as your plugin).
