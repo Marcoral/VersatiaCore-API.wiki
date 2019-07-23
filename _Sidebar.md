@@ -3,7 +3,7 @@
 * [Important facts](./Important-facts)
 
 # VersatiaCore's systems
-* [Messages system](./Messages-system)
+* [Message templates system](./Message-templates-system)
 * [Loggers system](./Loggers-system)
 * [Submodules system](./Submodules-system)
 * [Commands system](./Commands-system)
