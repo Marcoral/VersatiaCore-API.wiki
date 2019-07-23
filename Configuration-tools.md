@@ -6,16 +6,16 @@ Versatia allows you to create new files in your module's directory very easily.
 Creating file with some random content is as easy as this:
 
     public class YourPluginClass extends VersatiaPlugin {
-	   		protected void onVersatiaEnable(VersatiaModuleInitializer initializer) {
-		   		VersatiaConfigFile file = initializer.getConfig("subdirectory", "random_file.yml");
+        protected void onVersatiaEnable(VersatiaModuleInitializer initializer) {
+            VersatiaConfigFile file = initializer.getConfig("subdirectory", "random_file.yml");
 		   		
-		   		/* You can also use getProcessor() instead of getProcessorIgnoreContent().
-		   		* It wouldn't ignore existing data (if file exists). */
-		   		VersatiaConfigurationProcessor processor = file.getProcessorIgnoreContent();
+            /* You can also use getProcessor() instead of getProcessorIgnoreContent().
+	    * It wouldn't ignore existing data (if file exists). */
+	    VersatiaConfigurationProcessor processor = file.getProcessorIgnoreContent();
 
-				processor.setInt("randomInt", 16);
-				file.saveData();	//Saves all changes. Creates file and subdirectores if neccessary
-	   		}
+	    processor.setInt("randomInt", 16);
+	    file.saveData();	//Saves all changes. Creates file and subdirectores if neccessary
+	}
     }
 
 It would generate config
